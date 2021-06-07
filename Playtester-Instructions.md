@@ -1,5 +1,3 @@
-# Playtester Instructions
-
 # Create GitHub Account
 [Sign up](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home) for a GitHub account if you don’t already have one.
 
