@@ -28,7 +28,10 @@ NOTE: you can only perform this step after your account has been granted access 
 ![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623024025464_image.png)
 ![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623024298929_image.png)
 
+# Select a branch
+Select "Current branch" in GitHub Desktop to change the branch. This will need to be changed depending on what is being tested. Select the branch you would like to test by selecting its name and waiting for it to finish switching.
 
+![](https://i.imgur.com/sT2Au9b.png)
 
 # View the repo
 
@@ -44,4 +47,8 @@ To launch the game, open the DolphinMainline folder and launch Dolphin.exe. This
 ![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623024993080_image.png)
 ![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623025120570_image.png)
 
+# Receiving updates
 
+To receive the latest development updates, simply select "Fetch Origin" to pull the latest version of the repo.
+
+![](https://i.imgur.com/6V7uZwT.png)
