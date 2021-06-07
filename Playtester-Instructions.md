@@ -1,0 +1,49 @@
+# Playtester Instructions
+
+# Create GitHub Account
+[Sign up](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home) for a GitHub account if you don’t already have one.
+
+![](https://lh4.googleusercontent.com/CoBJM-BDZc16DqHSun9TBVSuApKcD2nHRBG28IlErmSj1HIgR2mMx9g8B2_MaS4jK12HgcUyKd-q5DcTXqZwfFusfhMmBD6VhnRfE_ft4kiwE6rtadEyj0YOn7DK9IzatAVgC32d)
+
+# Provide your GitHub account email
+
+In order to view the private playtest repository, you must manually be given access. Submit your GitHub account email to be added the repository.
+
+# Get GitHub Desktop
+
+Download and install the [GitHub Desktop](https://desktop.github.com/) app.
+![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623023665080_image.png)
+
+# Sign into GitHub Desktop
+
+![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623023852628_image.png)
+
+
+
+# Clone the m-ex-root repo
+NOTE: you can only perform this step after your account has been granted access to the repo.
+
+
+1. Select File in the top left and choose repository. 
+2. Select the m-ex-root repo and select Clone.
+
+![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623024025464_image.png)
+![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623024298929_image.png)
+
+
+
+# View the repo
+
+To view the repo on your computer, select Repository on the top toolbar and select “Show in Explorer”
+
+![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623024807722_image.png)
+
+# Launch the game
+
+To launch the game, open the DolphinMainline folder and launch Dolphin.exe. This Dolphin build is preconfigured to work with the Wii U / Mayflash controller adapter and launch the game. At this point, all you should need to do is select the Akaneia Build from the game list in Dolphin. 
+
+![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623024966011_image.png)
+![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623024993080_image.png)
+![](https://paper-attachments.dropbox.com/s_7E1908DCF808093D77C607455696E4EF73F73F0422C20D40EAD1346A66260DA8_1623025120570_image.png)
+
+
