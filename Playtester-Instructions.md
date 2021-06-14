@@ -70,15 +70,18 @@ To receive the latest development updates, simply select "Fetch Origin" to pull 
 ![](https://i.imgur.com/UbnnMF4.png)
 ![](https://i.imgur.com/69mniNi.png)
 
-2. Open the Akaneia filesysten by selecting File > Open Filesystem. Select the repository folder.
+2. Open the Akaneia filesysten by selecting File > Open Filesystem.
 
 ![](https://i.imgur.com/o7hu5JO.png)
+
+3. Select the repository folder.
+
 ![](https://i.imgur.com/9i7L91X.png)
 
-3. If prompted to update codes, select no.
+4. If prompted to update codes, select no.
 
 ![](https://i.imgur.com/EfZAXOh.png)
 
-4. Export as an iso and launch with Slippi!
+5. Export as an iso and launch with Slippi!
 
 ![](https://i.imgur.com/v4kq1hn.png)
