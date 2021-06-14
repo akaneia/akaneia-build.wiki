@@ -1,10 +1,10 @@
 # Table of contents
-1. [Getting Started](#gettingstarted)
+1. [Accessing the Repo](#start)
 2. [Playing Locally](#local)
 3. [Receiving Updates](#update)
 4. [Building ISO](#iso)
 
-# Getting Started <a name="gettingstarted"></a>
+# Accessing the Repo <a name="start"></a>
 
 ## Create GitHub Account
 [Sign up](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home) for a GitHub account if you don’t already have one.
